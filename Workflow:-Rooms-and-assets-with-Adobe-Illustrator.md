@@ -5,10 +5,8 @@ With **Errantry**, you can create and position assets to your scenes easily, but
 * **Adobe Illustrator CC or CS6** (we haven't tested this for older versions, they might work just fine)
 * **Texture Packer** (free or paid, TP from now on): <https://www.codeandweb.com/texturepacker>. You can also use any other app that creates texture atlases, that provides standard JSON output and PNG images.
 * Text editor of your choosing (Notepad++ for example)
-* **This [script]()** that you can download and pace into your Illustrator Scripts folder or simply drag to your scene when needed
-* **Optionally this [template Texture Packer project]()** if you want to skip setting up the project yourself
-
-You can also download an example package that has one scene with .AI file, exported assets, json files and Texture Packer file with exported texture atlasses **[here]().**
+* **This [script](https://github.com/Errantry/errantry/blob/master/errantry-illustrator-exporter.jsx)** that you can download and pace into your Illustrator Scripts folder or simply drag to your scene when needed
+* **Optionally this [template Texture Packer project](https://github.com/Errantry/errantry/blob/master/errantry_texturePacker_template.tps)** if you want to skip setting up the project yourself
 
 ***
 
